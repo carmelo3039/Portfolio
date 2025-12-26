@@ -1,0 +1,807 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Secular+One&display=swap');
+
+
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", serif;
+  scroll-behavior: smooth;
+
+}
+
+section
+{
+  padding: 6.25rem;
+}
+
+.banner
+{
+  position: relative;
+  min-height: 100vh;
+  background: url('../images/banner.jpg')no-repeat right/cover;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner h2
+{
+  font-size: 3em;
+  color: #fff;
+  font-weight: 500;
+  line-height: 1.5em;
+}
+
+.banner h2 span
+{
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.banner h3
+{
+  font-size: 1.5em;
+  color: #fff;
+  font-weight: 500;
+  line-height: 1.5em;
+}
+
+.btn
+{
+  position: relative;
+  background: #2196f3;
+  display: inline-block;
+  color: #fff;
+  margin-top: 1.25rem;
+  padding: 0.625rem 1.875rem;
+  font-size: 1.125rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.125rem;
+  font-weight: 500;
+}
+
+header
+{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2.5rem 6.25rem;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.5s
+}
+
+header.sticky
+{
+  background: #fff;
+  padding: 1.25rem 6.25rem;
+  box-shadow: 0 0.3125rem 1.25rem rgba(0, 0, 0, 0.1);
+}
+
+header .logo
+{
+  color: #fff;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.125rem;
+}
+
+header.sticky .logo
+{
+  color: #111;
+}
+
+header ul
+{
+  position: relative;
+  display: flex;
+}
+
+header ul li
+{
+  position: relative;
+  list-style: none;
+}
+
+header.sticky ul li a
+{
+  color: #111;
+}
+
+header ul li a
+{
+  position: relative;
+  display: inline-block;
+  margin: 0 0.9375rem;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header ul li a:hover
+{
+  color: #2196f3;
+}
+
+/* Toggle Button */
+header .toggle
+{
+  display: none;
+  position: relative;
+  width: 2.5rem;
+  height: 2.5rem;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+header .toggle img
+{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1.875rem;
+  height: 1.875rem;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+header .toggle .close-icon
+{
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+header .toggle.active .menu-icon
+{
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+header .toggle.active .close-icon
+{
+  opacity: 1;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.heading
+{
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.875rem;
+  color: #111;
+}
+
+.heading h2
+{
+  font-size: 1.875rem;
+  font-weight: 600;
+}
+
+.content
+{
+  display: flex;
+  justify-content: space-between;
+}
+
+.contentBx
+{
+  margin-right: 1.875rem;
+}
+
+.contentBx h3
+{
+  font-size: 1.5rem;
+  margin-bottom: 0.625rem;
+}
+
+.w50
+{
+  min-width: 50%;
+}
+
+img
+{
+  max-width: 100%;
+}
+
+.service
+{
+  background: #111;
+}
+
+.heading.white
+{
+  color: #fff;
+}
+
+.service .content
+{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.service .content .servicesBx
+{
+  background: #222;
+  padding: 2.5rem 1.25rem;
+  color: #fff;
+  max-width: 21.25rem;
+  margin: 1.25rem;
+  text-align: center;
+  transition: 0.5s;
+}
+
+.service .content .servicesBx:hover
+{
+  background: #2196f3;
+}
+
+.service .content .servicesBx img
+{
+  max-width: 5rem;
+  filter: invert(1);
+}
+
+.service .content .servicesBx h2
+{
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.work .content
+{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.work .content .workBx
+{
+  width: 50%;
+  padding: 1.25rem;
+}
+
+.work .content .workBx img
+{
+  max-width: 100%;
+}
+
+.testimonial
+{
+  background: #f7f7f7;
+}
+
+.testimonial .content
+{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.testimonial .content .testimonialBx
+{
+  max-width: calc(50% - 2.5rem);
+  padding: 3.75rem 2.5rem;
+  margin: 1.25rem;
+  background: #2193f3;
+}
+
+.testimonial .content .testimonialBx p
+{
+  color: #fff;
+  font-style: italic;
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+.testimonial .content .testimonialBx h3
+{
+  margin-top: 2.5rem;
+  text-align: end;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1em;
+}
+
+.testimonial .content .testimonialBx h3 span
+{
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.contact
+{
+  background: #111;
+}
+
+.contact .heading
+{
+  color: #fff;
+}
+
+.contact .content
+{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.contact .content .contact-info
+{
+  width: 48%;
+  color: #fff;
+}
+
+.contact .content .contact-info h3
+{
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.875rem;
+  color: #fff;
+}
+
+.contact .content .contact-info .contact-infoBx
+{
+  position: relative;
+}
+
+.contact .content .contact-info .contact-infoBx .box
+{
+  position: relative;
+  padding: 1.25rem 0;
+  display: flex;
+}
+
+.contact .content .contact-info .contact-infoBx .box .icon
+{
+  min-width: 3.75rem;
+  height: 3.75rem;
+  background: #2196f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  color: #fff;
+  margin-right: 0.9375rem;
+}
+
+.contact .content .contact-info .contact-infoBx .box .text
+{
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+}
+
+.contact .content .contact-info .contact-infoBx .box .text h3
+{
+  color: #2196f3;
+  font-weight: 600;
+  margin-bottom: 0.3125rem;
+  font-size: 1.25rem;
+}
+
+.contact .content .contact-info .contact-infoBx .box .text p
+{
+  color: #fff;
+  font-weight: 300;
+  line-height: 1.5em;
+}
+
+.contact .content .formBx
+{
+  width: 48%;
+  padding: 2.5rem;
+  background: #222;
+  border-radius: 0.625rem;
+}
+
+.contact .content .formBx form
+{
+  display: flex;
+  flex-direction: column;
+}
+
+.contact .content .formBx form h3
+{
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+.contact .content .formBx form input,
+.contact .content .formBx form textarea
+{
+  margin-bottom: 1.25rem;
+  padding: 0.9375rem;
+  background: #333;
+  color: #fff;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  resize: none;
+  border-radius: 0.3125rem;
+  font-family: "Poppins", serif;
+}
+
+.contact .content .formBx form input::placeholder,
+.contact .content .formBx form textarea::placeholder
+{
+  color: #999;
+}
+
+.contact .content .formBx form input[type="submit"]
+{
+  max-width: 12.5rem;
+  background: #2196f3;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.125rem;
+  font-weight: 600;
+  transition: 0.5s;
+}
+
+.contact .content .formBx form input[type="submit"]:hover
+{
+  background: #1976d2;
+}
+
+/* Menu Mobile com animação clip-path */
+@media (max-width: 991px)
+{
+  header
+  {
+    padding: 1.25rem 3.125rem;
+  }
+
+  header.sticky
+  {
+    padding: 0.9375rem 3.125rem;
+  }
+
+  header .toggle
+  {
+    display: block;
+  }
+
+  header .menu
+  {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    clip-path: circle(0% at 100% 0%);
+    transition: clip-path 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    z-index: 1000;
+  }
+
+  header .menu.active
+  {
+    clip-path: circle(150% at 100% 0%);
+  }
+
+  header .menu li
+  {
+    margin: 0.9375rem 0;
+    opacity: 0;
+    transform: translateX(3.125rem);
+    transition: opacity 0.5s ease calc(0.1s * var(--i)), transform 0.5s ease calc(0.1s * var(--i));
+  }
+
+  header .menu.active li
+  {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  header .menu li a
+  {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #fff;
+    padding: 0.625rem 1.875rem;
+    display: block;
+    position: relative;
+  }
+
+  header .menu li a::before
+  {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0.125rem;
+    background: #2196f3;
+    transition: width 0.3s ease;
+  }
+
+  header .menu li a:hover::before
+  {
+    width: 100%;
+  }
+
+  header.sticky .menu li a
+  {
+    color: #fff;
+  }
+
+  section
+  {
+    padding: 5rem 3.125rem;
+  }
+
+  .banner
+  {
+    padding: 6.25rem 3.125rem;
+  }
+
+  .banner h2
+  {
+    font-size: 2em;
+  }
+
+  .banner h3
+  {
+    font-size: 1.2em;
+  }
+
+  .content
+  {
+    flex-direction: column;
+  }
+
+  .contentBx
+  {
+    margin-right: 0;
+    margin-bottom: 1.875rem;
+  }
+
+  .w50
+  {
+    min-width: 100%;
+  }
+
+  .heading h2
+  {
+    font-size: 1.5rem;
+  }
+
+  .work .content .workBx
+  {
+    width: 100%;
+    padding: 0.625rem;
+  }
+
+  .testimonial .content .testimonialBx
+  {
+    max-width: 100%;
+    margin: 0.625rem;
+    padding: 2.5rem 1.875rem;
+  }
+
+  .contact .content .contact-info,
+  .contact .content .formBx
+  {
+    width: 100%;
+    margin-bottom: 1.875rem;
+  }
+
+  .contact .content .formBx
+  {
+    padding: 1.875rem 1.25rem;
+  }
+}
+
+@media (max-width: 600px)
+{
+  header
+  {
+    padding: 0.9375rem 1.25rem;
+  }
+
+  header.sticky
+  {
+    padding: 0.625rem 1.25rem;
+  }
+
+  header .logo
+  {
+    font-size: 1.25rem;
+  }
+
+  section
+  {
+    padding: 3.75rem 1.25rem;
+  }
+
+  .banner
+  {
+    padding: 5rem 1.25rem;
+  }
+
+  .banner h2
+  {
+    font-size: 1.5em;
+    line-height: 1.2em;
+  }
+
+  .banner h3
+  {
+    font-size: 1em;
+  }
+
+  .btn
+  {
+    padding: 0.5rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  .heading h2
+  {
+    font-size: 1.25rem;
+  }
+
+  .contentBx h3
+  {
+    font-size: 1.25rem;
+  }
+
+  .service .content .servicesBx
+  {
+    padding: 1.875rem 0.9375rem;
+    margin: 0.9375rem 0.625rem;
+  }
+
+  .contact .content .contact-info .contact-infoBx .box
+  {
+    flex-direction: column;
+    text-align: center;
+    padding: 0.9375rem 0;
+    align-items: center;
+  }
+
+  .contact .content .contact-info .contact-infoBx .box .icon
+  {
+    min-width: 3.125rem;
+    width: 3.125rem;
+    height: 3.125rem;
+    font-size: 1.25rem;
+    margin: 0 auto 0.9375rem auto;
+  }
+
+  .contact .content .contact-info .contact-infoBx .box .text
+  {
+    width: 100%;
+    align-items: center;
+  }
+
+  .contact .content .contact-info .contact-infoBx .box .text h3
+  {
+    font-size: 1.125rem;
+    text-align: center;
+  }
+
+  .contact .content .contact-info .contact-infoBx .box .text p
+  {
+    font-size: 0.875rem;
+    text-align: center;
+  }
+
+  .contact .content .contact-info h3
+  {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .contact .content .formBx form input[type="submit"]
+  {
+    max-width: 100%;
+  }
+}
+
+footer
+{
+  background: #111;
+  padding: 2.5rem 6.25rem;
+  text-align: center;
+  border-top: 0.0625rem solid rgba(255, 255, 255, 0.1);
+}
+
+footer .copyright
+{
+  color: #fff;
+}
+
+footer .copyright p
+{
+  font-size: 1rem;
+  color: #999;
+  margin-bottom: 1.25rem;
+  line-height: 1.8em;
+}
+
+footer .copyright p a
+{
+  color: #2196f3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+footer .copyright p a:hover
+{
+  color: #64b5f6;
+  text-decoration: underline;
+}
+
+footer .copyright .social
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+footer .copyright .social a
+{
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.8125rem;
+  height: 2.8125rem;
+  background: #222;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer .copyright .social a:hover
+{
+  background: #2196f3;
+  transform: translateY(-0.3125rem);
+  box-shadow: 0 0.3125rem 0.9375rem rgba(33, 150, 243, 0.4);
+}
+
+@media (max-width: 768px)
+{
+  footer
+  {
+    padding: 1.875rem 1.25rem;
+  }
+
+  footer .copyright p
+  {
+    font-size: 0.875rem;
+  }
+
+  footer .copyright .social a
+  {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.125rem;
+
+  }
+}
